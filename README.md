@@ -123,7 +123,7 @@ pip install mysql-connector-python
 
 Este paquete permite establecer la conexión entre Python y la base de datos MySQL.
 
-9. Ejecutar el proyecto
+8. Ejecutar el proyecto
 
 ```bash
 
