@@ -1,24 +1,11 @@
 Sistema de Gestión de Productos
 
-Aplicación web para la gestión de productos mediante una interfaz moderna desarrollada con React y Material UI, conectada a un backend desarrollado con Python y Flask.
-
-El sistema permite realizar operaciones CRUD completas sobre los productos: crear, consultar, actualizar y eliminar.
+API REST desarrollada con Python y Flask, integrada con una base de datos MySQL, que permite gestionar productos mediante operaciones CRUD (Create, Read, Update, Delete).
+El proyecto implementa endpoints para registrar, consultar, actualizar y eliminar productos, utilizando solicitudes HTTP y respuestas en formato JSON.
 
 ---
 
 🚀 Tecnologías utilizadas:
-
-Frontend
-  
-- React
-  
-- Vite
-  
-- Material UI (MUI)
-
-- JavaScript
-
-- CSS
 
 Backend
 
@@ -28,11 +15,23 @@ Backend
 
 - Flask-CORS
 
+- MySQL Connector/Python
+
 - API REST
 
 Base de datos
 
-- MySQL 
+- MySQL
+
+Herramientas de desarrollo
+
+- Visual Studio Code
+
+- MySQL Workbench
+
+- Postman
+
+- GitHub
 
 ---
 
@@ -51,26 +50,36 @@ Base de datos
 
 ---
 
-⚙️ Instalación
+⚙️ Instalación y Configuración 
 
-1. Clonar el repositorio
+1. Crear la base de datos
 
-Backend:
+
+Abrir MySQL Workbench y ejecutar las siguientes instrucciones SQL:
+
+```bash
+
+CREATE DATABASE jorge_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE jorge_db;
+
+
+```
+
+La tabla productos se crea automáticamente al ejecutar el backend si todavía no existe.
+
+2. Clonar el repositorio
 
 ```bash
 
 git clone https://github.com/Patogol35/python-flask-mysql-crud
 
-```
-
-Frontend
-
 
  ```
 
-2. Configuración del Backend
-
-Entrar a la carpeta del backend:
+3. Entrar a la carpeta del backend:
 
 ```bash
 
@@ -78,7 +87,7 @@ cd python-flask-mysql-crud
 
 ```
 
-Crear un entorno virtual:
+4. Crear un entorno virtual:
 
 ```bash
 
@@ -86,7 +95,7 @@ python -m venv venv
 
 ```
 
-Activar el entorno virtual en Windows:
+5. Activar el entorno virtual en Windows:
 
 ```bash
 
@@ -94,15 +103,27 @@ venv\Scripts\activate
 
 ```
 
-Instalar las dependencias:
+6. Instalar las dependencias:
 
 ```bash
 
-pip install flask flask-cors
+pip install -r requirements.txt
 
 ```
 
-Ejecutar Flask:
+7. Instalar MySQL Connector/Python
+
+Con el entorno virtual activado, ejecutar:
+
+```bash
+
+pip install mysql-connector-python
+
+```
+
+Este paquete permite establecer la conexión entre Python y la base de datos MySQL.
+
+9. Ejecutar el proyecto
 
 ```bash
 
@@ -110,7 +131,7 @@ python app.py
 
 ```
 
-El backend estará disponible en:
+El servidor estará disponible en:
 
 http://127.0.0.1:5000
 
@@ -150,7 +171,7 @@ Crear un producto
 Ejemplo del cuerpo de la petición:
 
 {
-  "nombre": "Laptop",
+  "nombre": "Laptop Dell",
   "descripcion": "Laptop para trabajo y desarrollo",
   "precio": 850,
   "categoria": "Tecnología"
@@ -178,7 +199,8 @@ Eliminar un producto
 
 Objetivo del proyecto
 
-Este proyecto fue desarrollado como una aplicación práctica para demostrar la integración entre un frontend moderno en React y un backend REST desarrollado con Python y Flask, implementando operaciones CRUD y una interfaz responsive.
+Este proyecto fue desarrollado con el propósito de implementar y demostrar el funcionamiento de una API REST utilizando Python y Flask, integrando una base de datos relacional MySQL.
+Permite aplicar conocimientos de programación backend, conexión y gestión de bases de datos, desarrollo de servicios web y pruebas de endpoints mediante Postman.
 
 ---
 
