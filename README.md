@@ -32,7 +32,7 @@ Backend
 
 Base de datos
 
-- SQLite
+- MySQL 
 
 ---
 
@@ -48,7 +48,6 @@ Base de datos
 
 - Actualizar listado
 
-- Notificaciones mediante Snackbar
 
 ---
 
@@ -60,15 +59,12 @@ Backend:
 
 ```bash
 
-git clone https://github.com/Patogol35/Crud-Python/
+git clone https://github.com/Patogol35/python-flask-mysql-crud
 
 ```
 
 Frontend
 
-```bash
-
-git clone https://github.com/Patogol35/Crud-React/
 
  ```
 
@@ -78,7 +74,7 @@ Entrar a la carpeta del backend:
 
 ```bash
 
-cd Crud-Python
+cd python-flask-mysql-crud
 
 ```
 
@@ -118,42 +114,6 @@ El backend estará disponible en:
 
 http://127.0.0.1:5000
 
-
-3. Configuración del Frontend
-
-En otra terminal, entrar al frontend:
-
-```bash
-
-cd Crud-Front
-
-```
-
-Instalar las dependencias:
-
-```bash
-
-npm install
-
-```
-
-Ejecutar el proyecto:
-
-```bash
-
-npm run dev
-
-```
-
-La aplicación estará disponible normalmente en:
-
-http://localhost:5173
-
----
-
-🔗 Comunicación Frontend → Backend
-
-El frontend se comunica con Flask mediante fetch() y una API REST.
 
 ---
 
@@ -213,47 +173,6 @@ Eliminar un producto
 
 - DELETE /productos/1
 
----
-
-🌐 Despliegue
-
-El backend puede desplegarse en servicios como Render.
-
-Build Command
-
-
-```bash
-
-pip install -r requirements.txt
-
-```
-
-Start Command 
-
-```bash
-
-python app.py
-
-```
-
-El backend utiliza automáticamente el puerto proporcionado por la plataforma mediante la variable de entorno PORT.
-
-Para el frontend, se debe configurar:
-VITE_API_URL=https://tu-backend.onrender.com
-
----
-
-🔐 Variables de entorno
-
-Si el proyecto utiliza variables de entorno, crea un archivo .env y evita subirlo a GitHub.
-
-Desarrollo
-
-VITE_API_URL=http://localhost:5000
-
-Producción
-
-Configura VITE_API_URL con la URL correspondiente al backend desplegado.
 
 ---
 
@@ -271,10 +190,3 @@ Máster en Ingeniería de Software y Sistemas Informáticos
 
 ---
 
-⭐ Si este proyecto te resulta útil, puedes darle una estrella al repositorio.
-
-📱 Diseño responsive
-
-🎨 Interfaz desarrollada con Material UI
-
-🔗 Comunicación entre React y Flask mediante API REST
